@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hot Wheels Classic Store</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background-color: #1a1a1a;
+  color: #f5f5f5;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  padding: 30px;
+  font-size: 32px;
+  background-color: #111;
+  border-bottom: 3px solid gold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Ô tài khoản nhỏ góc phải */
+.account-box {
+  background: #222;
+  padding: 15px;
+  border: 1px solid gold;
+  border-radius: 8px;
+  width: 220px;
+}
+
+.account-box h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: gold;
+}
+
+.account-box input {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 6px;
+  background: #333;
+  border: 1px solid gold;
+  color: white;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.account-box button {
+  width: 100%;
+  padding: 6px;
+  background: gold;
+  border: none;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.account-box button:hover {
+  background: #d4af37;
+}
+
+.banner {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #111, #222);
+}
+
+.banner h1 {
+  color: gold;
+  font-size: 40px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.section {
+  margin-top: 60px;
+  background: #222;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #444;
+}
+
+h2 {
+  color: gold;
+}
+
+.product-box {
+  margin-top: 20px;
+  background-color: #1f1f1f;
+  border: 1px solid gold;
+  padding: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.product-list {
+  display: none;
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+.product-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #444;
+}
+
+footer {
+  margin-top: 80px;
+  padding: 40px;
+  text-align: center;
+  background: #111;
+  border-top: 2px solid gold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div>HOT WHEELS CLASSIC STORE</div>
+
+  <!-- Ô tài khoản góc phải -->
+  <div class="account-box">
+    <h3>Tài khoản</h3>
+    <input type="text" id="username" placeholder="Tên đăng nhập">
+    <input type="password" id="password" placeholder="Mật khẩu">
+    <button onclick="register()">Đăng ký</button>
+    <p id="registerMessage" style="font-size:12px;color:lightgreen;"></p>
+  </div>
+</header>
+
+<div class="banner">
+  <h1>Bộ Sưu Tập Đẳng Cấp</h1>
+  <p>Chuyên các dòng xe Hot Wheels phiên bản sưu tầm cao cấp</p>
+</div>
+
+<div class="container">
+
+<div class="section">
+  <h2>Giới thiệu cửa hàng</h2>
+  <p>
+    Chuyên cung cấp các dòng xe mô hình sưu tầm cổ điển với phong cách sang trọng.
+  </p>
+</div>
+
+<div class="product-box" onclick="toggleProducts('list1')">
+  <h2>🚗 Bộ sưu tập Siêu Xe</h2>
+  <div class="product-list" id="list1">
+    <div class="product-item">Lamborghini Series</div>
+    <div class="product-item">Ferrari Classic</div>
+    <div class="product-item">Bugatti Limited</div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Quy chế hỗ trợ khách hàng</h2>
+  <ul>
+    <li>Tư vấn 24/7</li>
+    <li>Đổi trả trong 7
